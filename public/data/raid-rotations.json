@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:13:09.898Z",
+  "updatedAt": "2026-12-02T03:38:07.225Z",
   "failed": [],
   "rotations": [
     {
@@ -14,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/twilight-wishes-2026-deoxys.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -259,7 +259,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/deoxys-mega-metagross-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -506,7 +506,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/tropical-paradise-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -717,7 +717,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/tropical-paradise-2026-regidrago.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -871,7 +871,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1042,7 +1042,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1350,7 +1350,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1542,7 +1542,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1596,7 +1596,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1649,7 +1649,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1741,7 +1741,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-tornadus-incarnate-november-december-2026.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
         {
@@ -1903,15 +1903,132 @@
     {
       "id": "shadow-dialga-december-2026-january-2027",
       "title": "Shadow Dialga December 2026–January 2027",
-      "description": "Shadow Dialga in 5-star Shadow Raids",
+      "description": "Shadow Dratini, Shadow Cacnea, and Shadow Inkay in 1-star Shadow Raids; Shadow Onix, Shadow Lapras, and Shadow Stantler in 3-star Shadow Raids; Shadow Dialga in 5-star Shadow Raids",
       "start": "2026-12-02T06:00:00",
-      "end": "2027-01-05T22:00:00",
+      "end": "2027-01-05T20:00:00",
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-01T03:13:09.898Z",
+      "checkedAt": "2026-12-02T03:38:07.225Z",
       "ok": true,
       "bosses": [
+        {
+          "name": "Shadow Dratini",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 495,
+              "max": 574
+            },
+            "boosted": {
+              "min": 618,
+              "max": 717
+            }
+          }
+        },
+        {
+          "name": "Shadow Cacnea",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Grass"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 618,
+              "max": 709
+            },
+            "boosted": {
+              "min": 773,
+              "max": 887
+            }
+          }
+        },
+        {
+          "name": "Shadow Inkay",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dark",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 453,
+              "max": 529
+            },
+            "boosted": {
+              "min": 567,
+              "max": 662
+            }
+          }
+        },
+        {
+          "name": "Shadow Onix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Rock",
+            "Ground"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 541,
+              "max": 629
+            },
+            "boosted": {
+              "min": 677,
+              "max": 787
+            }
+          }
+        },
+        {
+          "name": "Shadow Lapras",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Water",
+            "Ice"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1377,
+              "max": 1509
+            },
+            "boosted": {
+              "min": 1721,
+              "max": 1886
+            }
+          }
+        },
+        {
+          "name": "Shadow Stantler",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Normal"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1118,
+              "max": 1236
+            },
+            "boosted": {
+              "min": 1398,
+              "max": 1546
+            }
+          }
+        },
         {
           "name": "Shadow Dialga",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png",
