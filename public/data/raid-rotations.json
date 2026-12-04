@@ -1,464 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T08:18:58.573Z",
+  "updatedAt": "2026-12-04T08:10:56.813Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "deoxys-mega-metagross-december-2026",
-      "title": "Deoxys and Mega Metagross in Raids",
-      "description": "Staryu, Munna, Gothita, and Komala in 1-star raids; Clefable, Drampa, and Wyrdeer in 3-star raids; Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) in 5-star raids; Mega Metagross in Mega raids",
-      "start": "2026-12-01T06:00:00",
-      "end": "2026-12-01T10:00:00",
-      "shadow": false,
-      "tags": [],
-      "source": "https://leekduck.com/raids/deoxys-mega-metagross-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Staryu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 613,
-              "max": 661
-            },
-            "boosted": {
-              "min": 766,
-              "max": 826
-            }
-          }
-        },
-        {
-          "name": "Munna",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 605,
-              "max": 654
-            },
-            "boosted": {
-              "min": 757,
-              "max": 818
-            }
-          }
-        },
-        {
-          "name": "Gothita",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 500,
-              "max": 543
-            },
-            "boosted": {
-              "min": 625,
-              "max": 679
-            }
-          }
-        },
-        {
-          "name": "Komala",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1403,
-              "max": 1475
-            },
-            "boosted": {
-              "min": 1754,
-              "max": 1844
-            }
-          }
-        },
-        {
-          "name": "Clefable",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fairy"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1322,
-              "max": 1392
-            },
-            "boosted": {
-              "min": 1653,
-              "max": 1741
-            }
-          }
-        },
-        {
-          "name": "Drampa",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal",
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1588,
-              "max": 1665
-            },
-            "boosted": {
-              "min": 1985,
-              "max": 2081
-            }
-          }
-        },
-        {
-          "name": "Wyrdeer",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1486,
-              "max": 1561
-            },
-            "boosted": {
-              "min": 1858,
-              "max": 1952
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Normal)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1717,
-              "max": 1806
-            },
-            "boosted": {
-              "min": 2146,
-              "max": 2257
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Defense)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fDEFENSE.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1228,
-              "max": 1299
-            },
-            "boosted": {
-              "min": 1535,
-              "max": 1624
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Attack)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fATTACK.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1372,
-              "max": 1474
-            },
-            "boosted": {
-              "min": 1716,
-              "max": 1842
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Speed)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fSPEED.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1568,
-              "max": 1645
-            },
-            "boosted": {
-              "min": 1960,
-              "max": 2056
-            }
-          }
-        },
-        {
-          "name": "Mega Metagross",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Steel",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2078,
-              "max": 2166
-            },
-            "boosted": {
-              "min": 2598,
-              "max": 2708
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "tropical-paradise-2026",
-      "title": "Tropical Paradise 2026",
-      "description": "Alolan Diglett, Frillish, and Sandygast in 1-star raids; Pyukumuku in 3-star raids; Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) in 5-star raids; Mega Metagross in Mega raids",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-02T06:00:00",
-      "shadow": false,
-      "tags": [
-        "Event"
-      ],
-      "source": "https://leekduck.com/raids/tropical-paradise-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Alolan Diglett",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ground",
-            "Steel"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 352,
-              "max": 389
-            },
-            "boosted": {
-              "min": 440,
-              "max": 486
-            }
-          }
-        },
-        {
-          "name": "Frillish",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Ghost"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 668,
-              "max": 718
-            },
-            "boosted": {
-              "min": 835,
-              "max": 898
-            }
-          }
-        },
-        {
-          "name": "Frillish (Female)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Ghost"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 668,
-              "max": 718
-            },
-            "boosted": {
-              "min": 835,
-              "max": 898
-            }
-          }
-        },
-        {
-          "name": "Sandygast",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ghost",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 655,
-              "max": 705
-            },
-            "boosted": {
-              "min": 819,
-              "max": 881
-            }
-          }
-        },
-        {
-          "name": "Pyukumuku",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 729,
-              "max": 784
-            },
-            "boosted": {
-              "min": 912,
-              "max": 980
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Normal)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1717,
-              "max": 1806
-            },
-            "boosted": {
-              "min": 2146,
-              "max": 2257
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Defense)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fDEFENSE.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1228,
-              "max": 1299
-            },
-            "boosted": {
-              "min": 1535,
-              "max": 1624
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Attack)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fATTACK.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1372,
-              "max": 1474
-            },
-            "boosted": {
-              "min": 1716,
-              "max": 1842
-            }
-          }
-        },
-        {
-          "name": "Deoxys (Speed)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fSPEED.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1568,
-              "max": 1645
-            },
-            "boosted": {
-              "min": 1960,
-              "max": 2056
-            }
-          }
-        },
-        {
-          "name": "Mega Metagross",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Steel",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2078,
-              "max": 2166
-            },
-            "boosted": {
-              "min": 2598,
-              "max": 2708
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "tropical-paradise-2026-regidrago",
       "title": "Tropical Paradise 2026 (Regidrago)",
@@ -470,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/tropical-paradise-2026-regidrago.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -624,7 +168,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -795,7 +339,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -1103,7 +647,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -1295,7 +839,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -1349,7 +893,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -1402,7 +946,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
@@ -1486,174 +1030,6 @@
       ]
     },
     {
-      "id": "shadow-tornadus-incarnate-november-december-2026",
-      "title": "Shadow Tornadus (Incarnate Forme) November–December 2026",
-      "description": "Shadow Larvitar, Shadow Mudkip, Shadow Makuhita, and Shadow Cranidos in 1-star Shadow Raids; Shadow Poliwhirl, Shadow Piloswine, and Shadow Prinplup in 3-star Shadow Raids; Shadow Tornadus (Incarnate Forme) in 5-star Shadow Raids",
-      "start": "2026-11-16T06:00:00",
-      "end": "2026-12-01T20:00:00",
-      "shadow": true,
-      "tags": [],
-      "source": "https://leekduck.com/raids/shadow-tornadus-incarnate-november-december-2026.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Shadow Larvitar",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm246.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Rock",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 513,
-              "max": 594
-            },
-            "boosted": {
-              "min": 642,
-              "max": 743
-            }
-          }
-        },
-        {
-          "name": "Shadow Mudkip",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm258.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 560,
-              "max": 644
-            },
-            "boosted": {
-              "min": 700,
-              "max": 805
-            }
-          }
-        },
-        {
-          "name": "Shadow Makuhita",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm296.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fighting"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 391,
-              "max": 467
-            },
-            "boosted": {
-              "min": 489,
-              "max": 583
-            }
-          }
-        },
-        {
-          "name": "Shadow Cranidos",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm408.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Rock"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 922,
-              "max": 1040
-            },
-            "boosted": {
-              "min": 1153,
-              "max": 1300
-            }
-          }
-        },
-        {
-          "name": "Shadow Poliwhirl",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm61.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 716,
-              "max": 811
-            },
-            "boosted": {
-              "min": 895,
-              "max": 1013
-            }
-          }
-        },
-        {
-          "name": "Shadow Piloswine",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm221.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ice",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1217,
-              "max": 1340
-            },
-            "boosted": {
-              "min": 1521,
-              "max": 1675
-            }
-          }
-        },
-        {
-          "name": "Shadow Prinplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm394.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 868,
-              "max": 972
-            },
-            "boosted": {
-              "min": 1086,
-              "max": 1215
-            }
-          }
-        },
-        {
-          "name": "Shadow Tornadus (Incarnate)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fINCARNATE.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1762,
-              "max": 1911
-            },
-            "boosted": {
-              "min": 2203,
-              "max": 2389
-            }
-          }
-        }
-      ]
-    },
-    {
       "id": "shadow-dialga-december-2026-january-2027",
       "title": "Shadow Dialga December 2026–January 2027",
       "description": "Shadow Dratini, Shadow Cacnea, and Shadow Inkay in 1-star Shadow Raids; Shadow Onix, Shadow Lapras, and Shadow Stantler in 3-star Shadow Raids; Shadow Dialga in 5-star Shadow Raids",
@@ -1662,7 +1038,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-03T08:18:58.573Z",
+      "checkedAt": "2026-12-04T08:10:56.813Z",
       "ok": true,
       "bosses": [
         {
