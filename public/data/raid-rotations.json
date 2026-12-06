@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T08:13:48.037Z",
+  "updatedAt": "2026-12-06T20:57:13.983Z",
   "failed": [],
   "rotations": [
     {
@@ -14,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/tropical-paradise-2026-regidrago.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -168,7 +168,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -339,7 +339,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -647,7 +647,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -839,7 +839,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -893,7 +893,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -946,7 +946,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
@@ -1038,7 +1038,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-06T08:13:48.037Z",
+      "checkedAt": "2026-12-06T20:57:13.983Z",
       "ok": true,
       "bosses": [
         {
