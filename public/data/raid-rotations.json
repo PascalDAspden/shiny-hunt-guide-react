@@ -1,197 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:41:56.136Z",
+  "updatedAt": "2026-12-10T23:35:01.927Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "regidrago-mega-slowbro-december-2026",
-      "title": "Regidrago and Mega Slowbro in Raids",
-      "description": "Alolan Diglett, Shellder, Tangela, and Shinx in 1-star raids; Alolan Exeggutor, Rhydon, and Hippowdon in 3-star raids; Regidrago in 5-star raids; Mega Slowbro in Mega raids",
-      "start": "2026-12-07T20:00:00",
-      "end": "2026-12-08T10:00:00",
-      "shadow": false,
-      "tags": [],
-      "source": "https://leekduck.com/raids/regidrago-mega-slowbro-december-2026.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Alolan Diglett",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ground",
-            "Steel"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 352,
-              "max": 389
-            },
-            "boosted": {
-              "min": 440,
-              "max": 486
-            }
-          }
-        },
-        {
-          "name": "Shellder",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm90.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 571,
-              "max": 617
-            },
-            "boosted": {
-              "min": 713,
-              "max": 771
-            }
-          }
-        },
-        {
-          "name": "Tangela",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm114.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Grass"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1212,
-              "max": 1278
-            },
-            "boosted": {
-              "min": 1515,
-              "max": 1598
-            }
-          }
-        },
-        {
-          "name": "Shinx",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm403.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 458,
-              "max": 500
-            },
-            "boosted": {
-              "min": 572,
-              "max": 625
-            }
-          }
-        },
-        {
-          "name": "Alolan Exeggutor",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm103.fALOLA.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Grass",
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1643,
-              "max": 1722
-            },
-            "boosted": {
-              "min": 2055,
-              "max": 2153
-            }
-          }
-        },
-        {
-          "name": "Rhydon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm112.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ground",
-            "Rock"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1736,
-              "max": 1816
-            },
-            "boosted": {
-              "min": 2170,
-              "max": 2270
-            }
-          }
-        },
-        {
-          "name": "Hippowdon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm450.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1684,
-              "max": 1763
-            },
-            "boosted": {
-              "min": 2105,
-              "max": 2204
-            }
-          }
-        },
-        {
-          "name": "Regidrago",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1614,
-              "max": 1699
-            },
-            "boosted": {
-              "min": 2017,
-              "max": 2124
-            }
-          }
-        },
-        {
-          "name": "Mega Slowbro",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1382,
-              "max": 1454
-            },
-            "boosted": {
-              "min": 1728,
-              "max": 1817
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "pokemon-champions-celebration-event-2026-regidrago",
       "title": "Pokémon Champions Celebration Event 2026 (Regidrago)",
@@ -203,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -374,7 +185,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -682,7 +493,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -874,7 +685,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -928,7 +739,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -983,7 +794,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -1056,7 +867,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
@@ -1148,7 +959,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-10T03:41:56.136Z",
+      "checkedAt": "2026-12-10T23:35:01.927Z",
       "ok": true,
       "bosses": [
         {
