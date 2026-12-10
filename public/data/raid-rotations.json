@@ -1,162 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T12:00:29.551Z",
+  "updatedAt": "2026-12-10T03:41:56.136Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "tropical-paradise-2026-regidrago",
-      "title": "Tropical Paradise 2026 (Regidrago)",
-      "description": "Alolan Diglett, Frillish, and Sandygast in 1-star raids; Pyukumuku in 3-star raids; Regidrago in 5-star raids; Mega Slowbro in Mega raids",
-      "start": "2026-12-02T06:00:00",
-      "end": "2026-12-07T20:00:00",
-      "shadow": false,
-      "tags": [
-        "Event"
-      ],
-      "source": "https://leekduck.com/raids/tropical-paradise-2026-regidrago.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Alolan Diglett",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ground",
-            "Steel"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 352,
-              "max": 389
-            },
-            "boosted": {
-              "min": 440,
-              "max": 486
-            }
-          }
-        },
-        {
-          "name": "Frillish",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Ghost"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 668,
-              "max": 718
-            },
-            "boosted": {
-              "min": 835,
-              "max": 898
-            }
-          }
-        },
-        {
-          "name": "Frillish (Female)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Ghost"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 668,
-              "max": 718
-            },
-            "boosted": {
-              "min": 835,
-              "max": 898
-            }
-          }
-        },
-        {
-          "name": "Sandygast",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ghost",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 655,
-              "max": 705
-            },
-            "boosted": {
-              "min": 819,
-              "max": 881
-            }
-          }
-        },
-        {
-          "name": "Pyukumuku",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 729,
-              "max": 784
-            },
-            "boosted": {
-              "min": 912,
-              "max": 980
-            }
-          }
-        },
-        {
-          "name": "Regidrago",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1614,
-              "max": 1699
-            },
-            "boosted": {
-              "min": 2017,
-              "max": 2124
-            }
-          }
-        },
-        {
-          "name": "Mega Slowbro",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Water",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1382,
-              "max": 1454
-            },
-            "boosted": {
-              "min": 1728,
-              "max": 1817
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "regidrago-mega-slowbro-december-2026",
       "title": "Regidrago and Mega Slowbro in Raids",
@@ -166,7 +12,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/regidrago-mega-slowbro-december-2026.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -357,7 +203,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -528,7 +374,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -836,7 +682,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -1028,7 +874,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -1082,7 +928,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -1137,7 +983,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -1210,7 +1056,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
@@ -1302,7 +1148,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-09T12:00:29.551Z",
+      "checkedAt": "2026-12-10T03:41:56.136Z",
       "ok": true,
       "bosses": [
         {
