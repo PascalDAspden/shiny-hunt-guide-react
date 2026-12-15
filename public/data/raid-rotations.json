@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:56:32.558Z",
+  "updatedAt": "2026-12-15T14:27:23.338Z",
   "failed": [],
   "rotations": [
     {
@@ -14,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -322,9 +322,337 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
+        {
+          "name": "Latias",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1921,
+              "max": 2006
+            },
+            "boosted": {
+              "min": 2402,
+              "max": 2507
+            }
+          }
+        },
+        {
+          "name": "Latios",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2090,
+              "max": 2178
+            },
+            "boosted": {
+              "min": 2613,
+              "max": 2723
+            }
+          }
+        },
+        {
+          "name": "Heatran",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm485.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fire",
+            "Steel"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2058,
+              "max": 2145
+            },
+            "boosted": {
+              "min": 2573,
+              "max": 2681
+            }
+          }
+        },
+        {
+          "name": "Cobalion",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm638.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Steel",
+            "Fighting"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1649,
+              "max": 1727
+            },
+            "boosted": {
+              "min": 2061,
+              "max": 2159
+            }
+          }
+        },
+        {
+          "name": "Terrakion",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm639.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Rock",
+            "Fighting"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2026,
+              "max": 2113
+            },
+            "boosted": {
+              "min": 2533,
+              "max": 2641
+            }
+          }
+        },
+        {
+          "name": "Virizion",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm640.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Grass",
+            "Fighting"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1649,
+              "max": 1727
+            },
+            "boosted": {
+              "min": 2061,
+              "max": 2159
+            }
+          }
+        },
+        {
+          "name": "Regieleki",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1524,
+              "max": 1602
+            },
+            "boosted": {
+              "min": 1905,
+              "max": 2002
+            }
+          }
+        },
+        {
+          "name": "Regidrago",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1614,
+              "max": 1699
+            },
+            "boosted": {
+              "min": 2017,
+              "max": 2124
+            }
+          }
+        },
+        {
+          "name": "Mega Gengar",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm94.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Ghost",
+            "Poison"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1566,
+              "max": 1644
+            },
+            "boosted": {
+              "min": 1958,
+              "max": 2055
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "raid-lineup-december-15-2026",
+      "title": "December 15 Raid Lineup",
+      "description": "Sableye, Meditite, Timburr, and Yamask in 1-star raids; Wobbuffet, Chimecho, and Hisuian Braviary in 3-star raids; Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago in 5-star raids; Mega Gengar in Mega raids",
+      "start": "2026-12-15T06:00:00",
+      "end": "2026-12-15T20:00:00",
+      "shadow": false,
+      "tags": [],
+      "source": "https://leekduck.com/raids/raid-lineup-december-15-2026.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Sableye",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dark",
+            "Ghost"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 789,
+              "max": 843
+            },
+            "boosted": {
+              "min": 986,
+              "max": 1054
+            }
+          }
+        },
+        {
+          "name": "Meditite",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fighting",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 359,
+              "max": 396
+            },
+            "boosted": {
+              "min": 449,
+              "max": 495
+            }
+          }
+        },
+        {
+          "name": "Timburr",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fighting"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 699,
+              "max": 751
+            },
+            "boosted": {
+              "min": 874,
+              "max": 939
+            }
+          }
+        },
+        {
+          "name": "Yamask",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Ghost"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 516,
+              "max": 561
+            },
+            "boosted": {
+              "min": 646,
+              "max": 701
+            }
+          }
+        },
+        {
+          "name": "Wobbuffet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 532,
+              "max": 586
+            },
+            "boosted": {
+              "min": 665,
+              "max": 733
+            }
+          }
+        },
+        {
+          "name": "Chimecho",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1224,
+              "max": 1291
+            },
+            "boosted": {
+              "min": 1530,
+              "max": 1614
+            }
+          }
+        },
+        {
+          "name": "Hisuian Braviary",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Psychic",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1531,
+              "max": 1608
+            },
+            "boosted": {
+              "min": 1914,
+              "max": 2010
+            }
+          }
+        },
         {
           "name": "Latias",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png",
@@ -514,7 +842,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -568,7 +896,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -614,16 +942,16 @@
     },
     {
       "id": "new-years-2027",
-      "title": "New Year's 2027",
-      "description": "Costumed Pikachu, Jigglypuff, and Hoothoot in 1-star raids",
+      "title": "New Year's 2027 (Lugia and Mega Glalie)",
+      "description": "Costumed Pikachu, Jigglypuff, and Hoothoot in 1-star raids; Lugia in 5-star raids; Mega Glalie in Mega Raids",
       "start": "2026-12-29T10:00:00",
-      "end": "2027-01-04T20:00:00",
+      "end": "2026-12-30T06:00:00",
       "shadow": false,
       "tags": [
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -684,6 +1012,198 @@
               "max": 484
             }
           }
+        },
+        {
+          "name": "Lugia",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Psychic",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2028,
+              "max": 2115
+            },
+            "boosted": {
+              "min": 2535,
+              "max": 2645
+            }
+          }
+        },
+        {
+          "name": "Mega Glalie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Ice"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1138,
+              "max": 1203
+            },
+            "boosted": {
+              "min": 1423,
+              "max": 1504
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-years-2027-therian-formes",
+      "title": "New Year's 2027 (Therian Formes and Mega Falinks)",
+      "description": "Costumed Pikachu, Jigglypuff, and Hoothoot in 1-star raids; Therian Forme Tornadus, Thundurus, and Landorus in 5-star raids; Mega Falinks in Mega Raids",
+      "start": "2026-12-30T06:00:00",
+      "end": "2027-01-04T20:00:00",
+      "shadow": false,
+      "tags": [
+        "Event"
+      ],
+      "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Party Top Hat Pikachu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 493,
+              "max": 536
+            },
+            "boosted": {
+              "min": 616,
+              "max": 670
+            }
+          }
+        },
+        {
+          "name": "Jigglypuff wearing a ribbon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Normal",
+            "Fairy"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 370,
+              "max": 413
+            },
+            "boosted": {
+              "min": 463,
+              "max": 517
+            }
+          }
+        },
+        {
+          "name": "Hoothoot wearing a New Year's outfit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Normal",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 349,
+              "max": 387
+            },
+            "boosted": {
+              "min": 436,
+              "max": 484
+            }
+          }
+        },
+        {
+          "name": "Tornadus (Therian)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fTHERIAN.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1756,
+              "max": 1837
+            },
+            "boosted": {
+              "min": 2196,
+              "max": 2296
+            }
+          }
+        },
+        {
+          "name": "Thundurus (Therian)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm642.fTHERIAN.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2002,
+              "max": 2091
+            },
+            "boosted": {
+              "min": 2503,
+              "max": 2614
+            }
+          }
+        },
+        {
+          "name": "Landorus (Therian)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm645.fTHERIAN.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Ground",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2151,
+              "max": 2241
+            },
+            "boosted": {
+              "min": 2688,
+              "max": 2801
+            }
+          }
+        },
+        {
+          "name": "Mega Falinks",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": false,
+          "types": [
+            "Fighting"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1278,
+              "max": 1347
+            },
+            "boosted": {
+              "min": 1598,
+              "max": 1683
+            }
+          }
         }
       ]
     },
@@ -696,7 +1216,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -780,6 +1300,219 @@
       ]
     },
     {
+      "id": "mega-latios-january-2027",
+      "title": "Mega Latios in Raids",
+      "description": "Mega Latios in Mega Raids.",
+      "start": "2027-01-06T06:00:00",
+      "end": "2027-01-12T22:00:00",
+      "shadow": false,
+      "tags": [],
+      "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Mega Latios",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2090,
+              "max": 2178
+            },
+            "boosted": {
+              "min": 2613,
+              "max": 2723
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mega-latias-january-2027",
+      "title": "Mega Latias in Raids",
+      "description": "Mega Latias in Mega Raids.",
+      "start": "2027-01-13T06:00:00",
+      "end": "2027-01-19T22:00:00",
+      "shadow": false,
+      "tags": [],
+      "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Mega Latias",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1921,
+              "max": 2006
+            },
+            "boosted": {
+              "min": 2402,
+              "max": 2507
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "raikou-entei-suicune-mega-mawile-january-2027",
+      "title": "Legendary Beasts and Mega Mawile in Raids",
+      "description": "Raikou, Entei, and Suicune in 5-star raids. Mega Mawile in Mega Raids.",
+      "start": "2027-01-20T06:00:00",
+      "end": "2027-01-26T22:00:00",
+      "shadow": false,
+      "tags": [],
+      "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Raikou",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm243.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1889,
+              "max": 1972
+            },
+            "boosted": {
+              "min": 2361,
+              "max": 2466
+            }
+          }
+        },
+        {
+          "name": "Entei",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm244.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fire"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1900,
+              "max": 1984
+            },
+            "boosted": {
+              "min": 2375,
+              "max": 2480
+            }
+          }
+        },
+        {
+          "name": "Suicune",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm245.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Water"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1627,
+              "max": 1704
+            },
+            "boosted": {
+              "min": 2033,
+              "max": 2130
+            }
+          }
+        },
+        {
+          "name": "Mega Mawile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm303.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Steel",
+            "Fairy"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 877,
+              "max": 934
+            },
+            "boosted": {
+              "min": 1096,
+              "max": 1167
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "reshiram-mega-steelix-january-2027",
+      "title": "Reshiram and Mega Steelix in Raids",
+      "description": "Reshiram in 5-star raids. Mega Steelix in Mega Raids.",
+      "start": "2027-01-27T06:00:00",
+      "end": "2027-02-02T22:00:00",
+      "shadow": false,
+      "tags": [],
+      "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Reshiram",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm643.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Dragon",
+            "Fire"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2217,
+              "max": 2307
+            },
+            "boosted": {
+              "min": 2771,
+              "max": 2884
+            }
+          }
+        },
+        {
+          "name": "Mega Steelix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+          "tier": "Mega Raids",
+          "canBeShiny": true,
+          "types": [
+            "Steel",
+            "Ground"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1308,
+              "max": 1379
+            },
+            "boosted": {
+              "min": 1635,
+              "max": 1724
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "shadow-dialga-december-2026-january-2027",
       "title": "Shadow Dialga December 2026–January 2027",
       "description": "Shadow Dratini, Shadow Cacnea, and Shadow Inkay in 1-star Shadow Raids; Shadow Onix, Shadow Lapras, and Shadow Stantler in 3-star Shadow Raids; Shadow Dialga in 5-star Shadow Raids",
@@ -788,7 +1521,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-14T14:56:32.558Z",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
       "ok": true,
       "bosses": [
         {
@@ -925,6 +1658,40 @@
             "boosted": {
               "min": 2682,
               "max": 2884
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shadow-palkia-january-2027",
+      "title": "Shadow Palkia January 2027",
+      "description": "Shadow Palkia in 5-star Shadow Raids",
+      "start": "2027-01-06T06:00:00",
+      "end": "2027-02-02T22:00:00",
+      "shadow": true,
+      "tags": [],
+      "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
+      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Shadow Palkia",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm484.icon.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Water",
+            "Dragon"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 2118,
+              "max": 2280
+            },
+            "boosted": {
+              "min": 2648,
+              "max": 2850
             }
           }
         }

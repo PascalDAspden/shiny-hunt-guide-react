@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:56:34.395Z",
+  "updatedAt": "2026-12-15T14:27:25.835Z",
   "rotations": [
-    {
-      "id": "weekly-2026-12-07-deino",
-      "species": "Deino",
-      "form": "Dynamax",
-      "start": "2026-12-07T00:00:00",
-      "end": "2026-12-14T00:00:00",
-      "source": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
-    },
     {
       "id": "weekly-2026-12-14-eevee",
       "species": "Eevee",
