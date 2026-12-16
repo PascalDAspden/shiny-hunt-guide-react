@@ -1,318 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:50:08.473Z",
+  "updatedAt": "2026-12-16T21:24:54.191Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "pokemon-champions-celebration-event-2026-legendaries",
-      "title": "Pokémon Champions Celebration Event 2026 (Legendary Rotation)",
-      "description": "Bagon, Litten, and Frigibax in 1-star raids; Raichu, Garchomp, and Rillaboom in 3-star raids; Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago in 5-star raids; Mega Gengar in Mega raids",
-      "start": "2026-12-09T06:00:00",
-      "end": "2026-12-14T20:00:00",
-      "shadow": false,
-      "tags": [
-        "Event"
-      ],
-      "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Bagon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 612,
-              "max": 660
-            },
-            "boosted": {
-              "min": 765,
-              "max": 826
-            }
-          }
-        },
-        {
-          "name": "Litten",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fire"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 545,
-              "max": 591
-            },
-            "boosted": {
-              "min": 682,
-              "max": 739
-            }
-          }
-        },
-        {
-          "name": "Frigibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon",
-            "Ice"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 662,
-              "max": 712
-            },
-            "boosted": {
-              "min": 827,
-              "max": 891
-            }
-          }
-        },
-        {
-          "name": "Raichu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1180,
-              "max": 1247
-            },
-            "boosted": {
-              "min": 1476,
-              "max": 1558
-            }
-          }
-        },
-        {
-          "name": "Garchomp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2174,
-              "max": 2264
-            },
-            "boosted": {
-              "min": 2718,
-              "max": 2830
-            }
-          }
-        },
-        {
-          "name": "Rillaboom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Grass"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1817,
-              "max": 1899
-            },
-            "boosted": {
-              "min": 2272,
-              "max": 2374
-            }
-          }
-        },
-        {
-          "name": "Latias",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1921,
-              "max": 2006
-            },
-            "boosted": {
-              "min": 2402,
-              "max": 2507
-            }
-          }
-        },
-        {
-          "name": "Latios",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2090,
-              "max": 2178
-            },
-            "boosted": {
-              "min": 2613,
-              "max": 2723
-            }
-          }
-        },
-        {
-          "name": "Heatran",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm485.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fire",
-            "Steel"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2058,
-              "max": 2145
-            },
-            "boosted": {
-              "min": 2573,
-              "max": 2681
-            }
-          }
-        },
-        {
-          "name": "Cobalion",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm638.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Steel",
-            "Fighting"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1649,
-              "max": 1727
-            },
-            "boosted": {
-              "min": 2061,
-              "max": 2159
-            }
-          }
-        },
-        {
-          "name": "Terrakion",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm639.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Rock",
-            "Fighting"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2026,
-              "max": 2113
-            },
-            "boosted": {
-              "min": 2533,
-              "max": 2641
-            }
-          }
-        },
-        {
-          "name": "Virizion",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm640.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Grass",
-            "Fighting"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1649,
-              "max": 1727
-            },
-            "boosted": {
-              "min": 2061,
-              "max": 2159
-            }
-          }
-        },
-        {
-          "name": "Regieleki",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1524,
-              "max": 1602
-            },
-            "boosted": {
-              "min": 1905,
-              "max": 2002
-            }
-          }
-        },
-        {
-          "name": "Regidrago",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dragon"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1614,
-              "max": 1699
-            },
-            "boosted": {
-              "min": 2017,
-              "max": 2124
-            }
-          }
-        },
-        {
-          "name": "Mega Gengar",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm94.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ghost",
-            "Poison"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1566,
-              "max": 1644
-            },
-            "boosted": {
-              "min": 1958,
-              "max": 2055
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "legendary-rotation-mega-gengar-december-2026",
       "title": "Legendary Rotation and Mega Gengar in Raids",
@@ -322,7 +12,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -514,7 +204,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raid-lineup-december-15-2026.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -842,7 +532,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1036,7 +726,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1091,7 +781,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1205,7 +895,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1356,7 +1046,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1448,7 +1138,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1482,7 +1172,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1516,7 +1206,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1607,7 +1297,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1661,7 +1351,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
@@ -1812,7 +1502,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
-      "checkedAt": "2026-12-16T08:50:08.473Z",
+      "checkedAt": "2026-12-16T21:24:54.191Z",
       "ok": true,
       "bosses": [
         {
