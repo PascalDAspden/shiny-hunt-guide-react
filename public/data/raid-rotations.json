@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:27:23.338Z",
+  "updatedAt": "2026-12-16T08:50:08.473Z",
   "failed": [],
   "rotations": [
     {
@@ -14,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -322,7 +322,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -514,7 +514,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raid-lineup-december-15-2026.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -836,15 +836,155 @@
     {
       "id": "ho-oh-mega-skarmory-december-2026",
       "title": "Ho-Oh and Mega Skarmory in Raids",
-      "description": "Ho-Oh in 5-star raids; Mega Skarmory in Mega raids",
+      "description": "Hisuian Growlithe, Bronzor, Helioptile, and Dedenne in 1-star raids; Alolan Golem, Magneton, and Alolan Marowak in 3-star raids; Ho-Oh in 5-star raids; Mega Skarmory in Mega raids",
       "start": "2026-12-16T06:00:00",
-      "end": "2026-12-22T22:00:00",
+      "end": "2026-12-22T10:00:00",
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
+        {
+          "name": "Hisuian Growlithe",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fire",
+            "Rock"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 703,
+              "max": 755
+            },
+            "boosted": {
+              "min": 879,
+              "max": 944
+            }
+          }
+        },
+        {
+          "name": "Bronzor",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Steel",
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 305,
+              "max": 344
+            },
+            "boosted": {
+              "min": 381,
+              "max": 430
+            }
+          }
+        },
+        {
+          "name": "Helioptile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric",
+            "Normal"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 489,
+              "max": 533
+            },
+            "boosted": {
+              "min": 612,
+              "max": 666
+            }
+          }
+        },
+        {
+          "name": "Dedenne",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric",
+            "Fairy"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 991,
+              "max": 1051
+            },
+            "boosted": {
+              "min": 1239,
+              "max": 1315
+            }
+          }
+        },
+        {
+          "name": "Alolan Golem",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Rock",
+            "Electric"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1608,
+              "max": 1685
+            },
+            "boosted": {
+              "min": 2010,
+              "max": 2106
+            }
+          }
+        },
+        {
+          "name": "Magneton",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1348,
+              "max": 1420
+            },
+            "boosted": {
+              "min": 1686,
+              "max": 1775
+            }
+          }
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": true,
+          "types": [
+            "Fire",
+            "Ghost"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 988,
+              "max": 1048
+            },
+            "boosted": {
+              "min": 1235,
+              "max": 1311
+            }
+          }
+        },
         {
           "name": "Ho-Oh",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
@@ -896,7 +1036,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -951,7 +1091,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1065,7 +1205,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1216,7 +1356,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1308,7 +1448,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1342,7 +1482,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1376,7 +1516,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1467,7 +1607,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1521,7 +1661,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {
@@ -1672,7 +1812,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
-      "checkedAt": "2026-12-15T14:27:23.338Z",
+      "checkedAt": "2026-12-16T08:50:08.473Z",
       "ok": true,
       "bosses": [
         {

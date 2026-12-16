@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:27:25.835Z",
+  "updatedAt": "2026-12-16T08:50:10.420Z",
   "rotations": [
     {
       "id": "weekly-2026-12-14-eevee",
@@ -27,6 +27,42 @@
       "start": "2026-12-28T00:00:00",
       "end": "2027-01-04T00:00:00",
       "source": "https://leekduck.com/events/max-mondays-2026-12-28/",
+      "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
+    },
+    {
+      "id": "weekly-2027-01-04-roggenrola",
+      "species": "Roggenrola",
+      "form": "Dynamax",
+      "start": "2027-01-04T00:00:00",
+      "end": "2027-01-11T00:00:00",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
+    },
+    {
+      "id": "weekly-2027-01-11-slowpoke",
+      "species": "Slowpoke",
+      "form": "Dynamax",
+      "start": "2027-01-11T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
+    },
+    {
+      "id": "weekly-2027-01-18-mareanie",
+      "species": "Mareanie",
+      "form": "Dynamax",
+      "start": "2027-01-18T00:00:00",
+      "end": "2027-01-25T00:00:00",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
+    },
+    {
+      "id": "weekly-2027-01-25-trapinch",
+      "species": "Trapinch",
+      "form": "Dynamax",
+      "start": "2027-01-25T00:00:00",
+      "end": "2027-02-01T00:00:00",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-25/",
       "notes": "Source states this Pokémon may appear at Power Spots during these dates; individual spots vary."
     }
   ],
