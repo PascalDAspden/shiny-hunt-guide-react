@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:24:54.191Z",
+  "updatedAt": "2026-12-17T06:39:57.478Z",
   "failed": [],
   "rotations": [
     {
@@ -12,7 +12,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -204,7 +204,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raid-lineup-december-15-2026.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -532,7 +532,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -718,6 +718,119 @@
       ]
     },
     {
+      "id": "clone-special-raid-day-2026",
+      "title": "Clone Special Raid Day",
+      "description": "Clone Pokémon appear in 1-star and 3-star raids except from 2:00 p.m. to 5:00 p.m. local time, when Armored Mewtwo takes over in 5-star raids.",
+      "start": "2026-12-19T06:00:00",
+      "end": "2026-12-19T21:00:00",
+      "shadow": false,
+      "tags": [
+        "Raid Day"
+      ],
+      "source": "https://leekduck.com/raids/clone-special-raid-day-2026.html",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
+      "ok": true,
+      "bosses": [
+        {
+          "name": "Clone Pikachu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fCOPY_2019.icon.png",
+          "tier": "1-Star Raids",
+          "canBeShiny": false,
+          "types": [
+            "Electric"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 493,
+              "max": 536
+            },
+            "boosted": {
+              "min": 616,
+              "max": 670
+            }
+          }
+        },
+        {
+          "name": "Clone Venusaur",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm3.fCOPY_2019.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": false,
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1480,
+              "max": 1554
+            },
+            "boosted": {
+              "min": 1851,
+              "max": 1943
+            }
+          }
+        },
+        {
+          "name": "Clone Charizard",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm6.fCOPY_2019.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": false,
+          "types": [
+            "Fire",
+            "Flying"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1574,
+              "max": 1651
+            },
+            "boosted": {
+              "min": 1968,
+              "max": 2064
+            }
+          }
+        },
+        {
+          "name": "Clone Blastoise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm9.fCOPY_2019.icon.png",
+          "tier": "3-Star Raids",
+          "canBeShiny": false,
+          "types": [
+            "Water"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1338,
+              "max": 1409
+            },
+            "boosted": {
+              "min": 1673,
+              "max": 1761
+            }
+          }
+        },
+        {
+          "name": "Armored Mewtwo",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
+          "tier": "5-Star Raids",
+          "canBeShiny": false,
+          "types": [
+            "Psychic"
+          ],
+          "combatPower": {
+            "normal": {
+              "min": 1740,
+              "max": 1821
+            },
+            "boosted": {
+              "min": 2175,
+              "max": 2276
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "lugia-mega-glalie-december-2026",
       "title": "Lugia and Mega Glalie in Raids",
       "description": "Lugia in 5-star raids; Mega Glalie in Mega raids",
@@ -726,7 +839,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -781,7 +894,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -895,7 +1008,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1046,7 +1159,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1138,7 +1251,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1172,7 +1285,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1206,7 +1319,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1297,7 +1410,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1351,7 +1464,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
@@ -1502,7 +1615,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
-      "checkedAt": "2026-12-16T21:24:54.191Z",
+      "checkedAt": "2026-12-17T06:39:57.478Z",
       "ok": true,
       "bosses": [
         {
