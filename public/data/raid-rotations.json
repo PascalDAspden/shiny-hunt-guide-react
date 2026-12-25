@@ -1,200 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:16:24.496Z",
+  "updatedAt": "2026-12-25T07:00:33.333Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "winter-holiday-2026",
-      "title": "Winter Holiday 2026 (Ho-Oh and Mega Skarmory)",
-      "description": "Costumed Dedenne, costumed Wooloo, and Rolycoly in 1-star raids; costumed Sudowoodo, Tangrowth, Charjabug, and Clodsire in 3-star raids; Ho-Oh in 5-star raids; Mega Skarmory in Mega raids",
-      "start": "2026-12-22T10:00:00",
-      "end": "2026-12-23T06:00:00",
-      "shadow": false,
-      "tags": [
-        "Event"
-      ],
-      "source": "https://leekduck.com/raids/winter-holiday-2026.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Dedenne wearing Holiday Attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric",
-            "Fairy"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 991,
-              "max": 1051
-            },
-            "boosted": {
-              "min": 1239,
-              "max": 1315
-            }
-          }
-        },
-        {
-          "name": "Wooloo wearing Holiday Attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 366,
-              "max": 403
-            },
-            "boosted": {
-              "min": 457,
-              "max": 504
-            }
-          }
-        },
-        {
-          "name": "Rolycoly",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Rock"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 315,
-              "max": 349
-            },
-            "boosted": {
-              "min": 393,
-              "max": 437
-            }
-          }
-        },
-        {
-          "name": "Sudowoodo wearing winter attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Rock"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1162,
-              "max": 1227
-            },
-            "boosted": {
-              "min": 1452,
-              "max": 1534
-            }
-          }
-        },
-        {
-          "name": "Tangrowth wearing holiday attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Grass"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1653,
-              "max": 1731
-            },
-            "boosted": {
-              "min": 2067,
-              "max": 2164
-            }
-          }
-        },
-        {
-          "name": "Charjabug wearing winter attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Bug",
-            "Electric"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 912,
-              "max": 970
-            },
-            "boosted": {
-              "min": 1140,
-              "max": 1212
-            }
-          }
-        },
-        {
-          "name": "Clodsire wearing holiday attire",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Poison",
-            "Ground"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1051,
-              "max": 1115
-            },
-            "boosted": {
-              "min": 1313,
-              "max": 1394
-            }
-          }
-        },
-        {
-          "name": "Ho-Oh",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fire",
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2119,
-              "max": 2207
-            },
-            "boosted": {
-              "min": 2649,
-              "max": 2759
-            }
-          }
-        },
-        {
-          "name": "Mega Skarmory",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Steel",
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1139,
-              "max": 1204
-            },
-            "boosted": {
-              "min": 1424,
-              "max": 1506
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "lugia-mega-glalie-december-2026",
       "title": "Lugia and Mega Glalie in Raids",
@@ -204,7 +12,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -259,7 +67,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/winter-holiday-2026-lugia.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -450,7 +258,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -564,7 +372,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -715,7 +523,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -807,7 +615,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -843,7 +651,7 @@
         "Raid Day"
       ],
       "source": "https://leekduck.com/raids/froslass-super-mega-raid-day-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -877,7 +685,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -911,7 +719,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -1002,7 +810,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -1056,7 +864,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
@@ -1207,7 +1015,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
-      "checkedAt": "2026-12-24T23:16:24.496Z",
+      "checkedAt": "2026-12-25T07:00:33.333Z",
       "ok": true,
       "bosses": [
         {
