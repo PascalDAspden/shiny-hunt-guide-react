@@ -1,233 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:14:48.651Z",
+  "updatedAt": "2027-01-01T07:40:26.583Z",
   "failed": [],
   "rotations": [
-    {
-      "id": "lugia-mega-glalie-december-2026",
-      "title": "Lugia and Mega Glalie in Raids",
-      "description": "Lugia in 5-star raids; Mega Glalie in Mega raids",
-      "start": "2026-12-23T06:00:00",
-      "end": "2026-12-29T22:00:00",
-      "shadow": false,
-      "tags": [],
-      "source": "https://leekduck.com/raids/lugia-mega-glalie-december-2026.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Lugia",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic",
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2028,
-              "max": 2115
-            },
-            "boosted": {
-              "min": 2535,
-              "max": 2645
-            }
-          }
-        },
-        {
-          "name": "Mega Glalie",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ice"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1138,
-              "max": 1203
-            },
-            "boosted": {
-              "min": 1423,
-              "max": 1504
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "new-years-2027",
-      "title": "New Year's 2027 (Lugia and Mega Glalie)",
-      "description": "Costumed Pikachu, Jigglypuff, and Hoothoot in 1-star raids; Alolan Raichu, Primeape, and Absol in 3-star raids; Lugia in 5-star raids; Mega Glalie in Mega Raids",
-      "start": "2026-12-29T10:00:00",
-      "end": "2026-12-30T06:00:00",
-      "shadow": false,
-      "tags": [
-        "Event"
-      ],
-      "source": "https://leekduck.com/raids/new-years-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
-      "ok": true,
-      "bosses": [
-        {
-          "name": "Party Top Hat Pikachu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 493,
-              "max": 536
-            },
-            "boosted": {
-              "min": 616,
-              "max": 670
-            }
-          }
-        },
-        {
-          "name": "Jigglypuff wearing a ribbon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal",
-            "Fairy"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 370,
-              "max": 413
-            },
-            "boosted": {
-              "min": 463,
-              "max": 517
-            }
-          }
-        },
-        {
-          "name": "Hoothoot wearing a New Year's outfit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
-          "tier": "1-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Normal",
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 349,
-              "max": 387
-            },
-            "boosted": {
-              "min": 436,
-              "max": 484
-            }
-          }
-        },
-        {
-          "name": "Alolan Raichu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.fALOLA.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Electric",
-            "Psychic"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1238,
-              "max": 1306
-            },
-            "boosted": {
-              "min": 1548,
-              "max": 1633
-            }
-          }
-        },
-        {
-          "name": "Primeape",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm57.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Fighting"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1239,
-              "max": 1307
-            },
-            "boosted": {
-              "min": 1549,
-              "max": 1634
-            }
-          }
-        },
-        {
-          "name": "Absol",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm359.icon.png",
-          "tier": "3-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Dark"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1370,
-              "max": 1443
-            },
-            "boosted": {
-              "min": 1712,
-              "max": 1805
-            }
-          }
-        },
-        {
-          "name": "Lugia",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
-          "tier": "5-Star Raids",
-          "canBeShiny": true,
-          "types": [
-            "Psychic",
-            "Flying"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 2028,
-              "max": 2115
-            },
-            "boosted": {
-              "min": 2535,
-              "max": 2645
-            }
-          }
-        },
-        {
-          "name": "Mega Glalie",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-          "tier": "Mega Raids",
-          "canBeShiny": true,
-          "types": [
-            "Ice"
-          ],
-          "combatPower": {
-            "normal": {
-              "min": 1138,
-              "max": 1203
-            },
-            "boosted": {
-              "min": 1423,
-              "max": 1504
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "new-years-2027-therian-formes",
       "title": "New Year's 2027 (Therian Formes and Mega Falinks)",
@@ -239,7 +14,7 @@
         "Event"
       ],
       "source": "https://leekduck.com/raids/new-years-2027-therian-formes.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -450,7 +225,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -542,7 +317,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latios-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -578,7 +353,7 @@
         "Raid Day"
       ],
       "source": "https://leekduck.com/raids/froslass-super-mega-raid-day-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -612,7 +387,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/mega-latias-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -646,7 +421,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -737,7 +512,7 @@
       "shadow": false,
       "tags": [],
       "source": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -791,7 +566,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-dialga-december-2026-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
@@ -942,7 +717,7 @@
       "shadow": true,
       "tags": [],
       "source": "https://leekduck.com/raids/shadow-palkia-january-2027.html",
-      "checkedAt": "2026-12-31T20:14:48.651Z",
+      "checkedAt": "2027-01-01T07:40:26.583Z",
       "ok": true,
       "bosses": [
         {
